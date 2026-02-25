@@ -28,6 +28,10 @@ public class UserController {
     public String testUserController() {
         return "Hello from user Controller!";
     }
+    @GetMapping("/me")
+    public String testCurrentUser() {
+        return "Hello from me";
+    }
 
     @GetMapping
     public List<User> getAllUsers() {
